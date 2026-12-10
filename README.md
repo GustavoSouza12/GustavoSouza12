@@ -2,13 +2,9 @@
 ## 👨🏻‍💻 A little bit about me
 
 Hi there 👋🏻  
-I'm Gustavo Souza, currently working as an Analytics Engineer at Itaú Unibanco, leveraging the AWS ecosystem to build scalable data solutions and empower decision-making through analytics.
+I'm Gustavo Souza, currently working as an Data Engineer at Subscribe, leveraging the AWS ecosystem to build scalable data solutions and empower decision-making through analytics.
 
 <!--- 👻 I'm posting my projects on instagram: <a href="">@gstdev1</a> 😎-->
-
-## Github status :fire:
-
-[![Anurag's github stats ](https://github-readme-stats.vercel.app/api?username=gustavosouza12&theme=radical)](https://github.com/gustavosouza12/github-readme-stats)
 
 ## Say hello 👋
 
