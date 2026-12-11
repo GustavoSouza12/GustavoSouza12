@@ -2,7 +2,7 @@
 ## 👨🏻‍💻 A little bit about me
 
 Hi there 👋🏻  
-I'm Gustavo Souza, currently working as an Data Engineer at Subscribe, leveraging the AWS ecosystem to build scalable data solutions and empower decision-making through analytics.
+I'm Gustavo Souza, currently working as an Data Engineer at Subscribe, leveraging the Snowflake/DBT ecosystem to build scalable data solutions and empower decision-making through analytics.
 
 <!--- 👻 I'm posting my projects on instagram: <a href="">@gstdev1</a> 😎-->
 
